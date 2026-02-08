@@ -1,0 +1,30 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "1.0",
+	"FriendlyName": "Blueprint MCP",
+	"Description": "WebSocket server for programmatic Blueprint manipulation via MCP",
+	"Category": "Editor",
+	"CreatedBy": "Claude Code",
+	"EnabledByDefault": true,
+	"CanContainContent": false,
+	"IsBetaVersion": true,
+	"Installed": false,
+	"Plugins": [
+		{
+			"Name": "EnhancedInput",
+			"Enabled": true
+		},
+		{
+			"Name": "EditorScriptingUtilities",
+			"Enabled": true
+		}
+	],
+	"Modules": [
+		{
+			"Name": "BlueprintMCP",
+			"Type": "Editor",
+			"LoadingPhase": "Default"
+		}
+	]
+}

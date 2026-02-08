@@ -1,0 +1,18 @@
+[project]
+name = "ue5-mcp"
+version = "0.1.0"
+description = "MCP server for UE5 Blueprint manipulation"
+requires-python = ">=3.10"
+dependencies = [
+    "mcp>=1.0.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["."]
+
+[project.scripts]
+ue5-mcp = "ue5_mcp_server:main"
